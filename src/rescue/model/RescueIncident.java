@@ -1,9 +1,11 @@
 package rescue.model;
 
-import rescue.exceptions.RescueException;
-
 import java.util.ArrayList;
 import java.util.List;
+
+import rescue.exceptions.MissingLocationException;
+import rescue.exceptions.RescueException;
+
 
 public class RescueIncident {
     private final String incidentId;
@@ -17,23 +19,25 @@ public class RescueIncident {
     private IncidentStatus status;
     private RescueTeam assignedTeam;
 
+
     public RescueIncident(String incidentId, Animal animal, String location, boolean immediateDanger,
                           List<Equipment> specialRequirements, String reporterContact) throws RescueException {
         this(incidentId, animal, location, immediateDanger, specialRequirements, reporterContact,
                 0, PriorityLevel.LOW, IncidentStatus.PENDING_ASSIGNMENT, null);
     }
 
+
     public RescueIncident(String incidentId, Animal animal, String location, boolean immediateDanger,
                           List<Equipment> specialRequirements, String reporterContact,
                           int priorityScore, PriorityLevel priorityLevel, IncidentStatus status,
-                          RescueTeam assignedTeam) throws  RescueException {
+                          RescueTeam assignedTeam) throws RescueException {
         if (incidentId == null || incidentId.trim().isEmpty()) {
-            throw new RescueException("IncidentId is null or empty");
+            throw new RescueException("Incident ID cannot be empty.");
         }
         if (location == null || location.trim().isEmpty()) {
-            throw new RescueException("Location is missing");
+            throw new MissingLocationException("Location is missing.");
         }
-        this.incidentId = incidentId;
+        this.incidentId = incidentId.trim();
         this.animal = animal;
         this.location = location.trim();
         this.immediateDanger = immediateDanger;
@@ -62,7 +66,7 @@ public class RescueIncident {
     }
 
     public List<Equipment> getSpecialRequirements() {
-        return specialRequirements;
+        return new ArrayList<Equipment>(specialRequirements);
     }
 
     public String getReporterContact() {
@@ -77,34 +81,37 @@ public class RescueIncident {
         return priorityLevel;
     }
 
-    public IncidentStatus getStatus() {
-        return status;
-    }
-
-    public void setStatus(IncidentStatus status) {
-        this.status = status;
-    }
-
     public synchronized void setPriority(int score, PriorityLevel level) {
         this.priorityScore = score;
         this.priorityLevel = level;
     }
 
+    public synchronized IncidentStatus getStatus() {
+        return status;
+    }
+
+    public synchronized void setStatus(IncidentStatus status) {
+        this.status = status;
+    }
+
     public synchronized RescueTeam getAssignedTeam() {
-        return  assignedTeam;
+        return assignedTeam;
     }
 
-    public synchronized  void setAssignedTeam(RescueTeam assignedTeam) {
-        this.assignedTeam = assignedTeam;
+
+    public synchronized void setAssignedTeam(RescueTeam team) {
+        this.assignedTeam = team;
     }
 
-    public synchronized String getAssignedTeamId(){
+
+    public synchronized String getAssignedTeamId() {
         if (assignedTeam == null) {
             return null;
         }
-        return  assignedTeam.getTeamId();
+        return assignedTeam.getTeamId();
     }
 
+    @Override
     public String toString() {
         return incidentId + " | " + animal + " | " + location + " | " + priorityLevel
                 + " (" + priorityScore + ") | " + status;
