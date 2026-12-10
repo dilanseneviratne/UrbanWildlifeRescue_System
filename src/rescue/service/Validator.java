@@ -154,6 +154,14 @@ public class Validator {
         return result;
     }
 
+    public static List<String> teamSkills(String text) throws InvalidTeamException {
+        List<String> skills = splitList(text, ",");
+        if (skills.isEmpty()) {
+            throw new InvalidTeamException("A team needs at least one rescue skill.");
+        }
+        return skills;
+    }
+
     public static int maxIncidents(String text) throws InvalidTeamException{
         try{
             int n = Integer.parseInt(clean(text));
