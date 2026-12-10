@@ -8,9 +8,6 @@ import java.util.Collections;
 import java.util.Comparator;
 import java.util.List;
 
-import rescue.concurrency.PriorityTask;
-import rescue.concurrency.ReportProcessor;
-import rescue.concurrency.TeamSearchTask;
 import rescue.exceptions.DuplicateIncidentException;
 import rescue.exceptions.FileOperationException;
 import rescue.exceptions.InvalidStatusException;
@@ -298,49 +295,6 @@ public class IncidentManager {
     }
 
 
-    public List<String> processReportsConcurrently(List<String[]> reports) {
-        List<String> results = Collections.synchronizedList(new ArrayList<String>());
-        List<Thread> threads = new ArrayList<Thread>();
-        int number = 1;
-        for (String[] report : reports) {
-            threads.add(new Thread(new ReportProcessor(this, report, results), "Report-Thread-" + number));
-            number++;
-        }
-        startAndWait(threads);
-        synchronized (results) {
-            return new ArrayList<String>(results);
-        }
-    }
-
-    public List<String> calculatePrioritiesConcurrently() throws RescueException {
-        List<String> results = Collections.synchronizedList(new ArrayList<String>());
-        List<Thread> threads = new ArrayList<Thread>();
-        int number = 1;
-        for (RescueIncident incident : getIncidents()) {
-            threads.add(new Thread(new PriorityTask(calculator, incident, results), "Priority-Thread-" + number));
-            number++;
-        }
-        startAndWait(threads);
-        saveIncidents();
-        synchronized (results) {
-            return new ArrayList<String>(results);
-        }
-    }
-
-    public List<String> searchTeamsForPendingConcurrently() {
-        List<String> results = Collections.synchronizedList(new ArrayList<String>());
-        List<RescueTeam> allTeams = getTeams();
-        List<Thread> threads = new ArrayList<Thread>();
-        int number = 1;
-        for (RescueIncident incident : getPendingIncidents()) {
-            threads.add(new Thread(new TeamSearchTask(matcher, incident, allTeams, results), "Search-Thread-" + number));
-            number++;
-        }
-        startAndWait(threads);
-        synchronized (results) {
-            return new ArrayList<String>(results);
-        }
-    }
 
     private void startAndWait(List<Thread> threads) {
         for (Thread thread : threads) {
