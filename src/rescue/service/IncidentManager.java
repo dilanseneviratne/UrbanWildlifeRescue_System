@@ -252,6 +252,16 @@ public class IncidentManager {
                 + current + " to " + newStatus);
     }
 
+    /**
+     * Updates a team's availability and saves teams.csv
+     */
+    public synchronized void updateTeamAvailability(String teamId, boolean available) throws RescueException{
+        RescueTeam team = findTeam(teamId);
+        team.seatAvailability(available);
+        saveTeams();
+        AppLogger.log("INFO", "Team " + team.getTeamId() + " status updated to " + team.getStatus());
+    }
+
 
     public List<String> generateReport() throws RescueException {
         List<RescueIncident> all = getIncidents();

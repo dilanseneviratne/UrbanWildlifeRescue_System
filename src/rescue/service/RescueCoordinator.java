@@ -37,4 +37,9 @@ public class RescueCoordinator {
     public List<String> generateReport() throws  RescueException {
         return manager.generateReport();
     }
+
+    public void updateTeamAvailability(String teamId, boolean availability) throws  RescueException{
+        manager.updateTeamAvailability(teamId, availability);
+        AppLogger.log("INFO", "Coordinator " + name + " updated availability of team " + teamId.toUpperCase());
+    }
 }

@@ -73,6 +73,8 @@ public class ConsoleMenu {
                 case 11:
                     demoConcurrentSearch();
                     break;
+                case 12:
+                    updateAvailability();
                 default:
                     running = false;
             }
@@ -89,6 +91,7 @@ public class ConsoleMenu {
         printMenuLine(5, "[Coordinator]", "Search available teams for an incident");
         printMenuLine(6, "[Coordinator]", "Assign a rescue team");
         printMenuLine(7, "[Rescue Team]", "Update incident status");
+        printMenuLine(12, "[Coordinator]", "Update rescue team availability");
         printMenuLine(8, "[Coordinator]", "Generate rescue report");
         printMenuLine(9, "[Concurrency]", "Process multiple incoming reports");
         printMenuLine(10, "[Concurrency]", "Calculate priorities concurrently");
@@ -441,6 +444,34 @@ public class ConsoleMenu {
         }
         for (String line : lines) {
             System.out.println(line);
+        }
+    }
+
+    /**
+     * Use case: Update Rescue Team Availability
+     */
+    private void updateAvailability(){
+        List<RescueTeam> list = manager.getTeams();
+        if (list.isEmpty()) {
+            System.out.println("There are no rescue teams.");
+            return;
+        }
+        System.out.println("\nRescue Team");
+        printTeamTable(list);
+        String teamId = readLine("\nnEnter the team ID to update (or press Enter to cancel): ");
+        if (teamId.isEmpty()) {
+            return;
+        }
+        try{
+            RescueTeam team = manager.findTeam(teamId);
+            System.out.println("Current status of " + team.getTeamId() + ": " + team.getStatus()
+                    + " (workload " + team.getCurrentWorkload() + "/" + team.getMaxIncidents() + ")");
+            String availableText = askUntilValid("Set team available for duty? (yes/no)", "yesNo");
+            boolean available = Validator.yesNo(availableText);
+            coordinator.updateTeamAvailability(team.getTeamId(), available);
+            System.out.println("Team " + team.getTeamId() + " status is now " + team.getStatus() + ".");
+        } catch (RescueException e) {
+            showError(e);
         }
     }
 }

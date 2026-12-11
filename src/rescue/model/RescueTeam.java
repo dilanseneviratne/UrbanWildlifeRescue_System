@@ -151,6 +151,22 @@ public class RescueTeam {
         }
     }
 
+    /**
+     * Updates team on-duty/off-duty availability (cannot go UNAVAILABLE with active workload)
+     */
+    public synchronized void seatAvailability(boolean available) throws InvalidTeamException{
+        if (!available && currentWorkload > 0){
+            throw new InvalidTeamException("Cannot mark team " + teamId
+                + " as UNAVAILABLE while it has " + currentWorkload
+                + " active incident(s). Complete its assigned incidents first.");
+        }
+        if (available){
+            this.status = (currentWorkload > 0) ? TeamStatus.ASSIGNED : TeamStatus.AVAILABLE;
+        }else {
+            this.status = TeamStatus.UNAVAILABLE;
+        }
+    }
+
     public String toString(){
         return teamId + " (" + status + ", workload " + getCurrentWorkload() + "/" + maxIncidents + ")";
     }
