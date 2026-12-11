@@ -31,7 +31,7 @@ public class Equipment {
         return name;
     }
 
-    public static String joinNames(List<Equipment> list, String seperator){
+    public static String joinNames(List<Equipment> list, String separator){
         if (list.isEmpty()){
             return "none";
         }
@@ -42,7 +42,7 @@ public class Equipment {
                 i++
         ){
             if (i > 0){
-                sb.append(seperator);
+                sb.append(separator);
             }
             sb.append(list.get(i).getName());
         }
