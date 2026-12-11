@@ -62,19 +62,20 @@ public class ConsoleMenu {
                     updateStatus();
                     break;
                 case 8:
+                    updateAvailability();
+
+                case 9:
                     generateReport();
                     break;
-                case 9:
+                case 10:
                     demoConcurrentReports();
                     break;
-                case 10:
+                case 11:
                     demoConcurrentPriorities();
                     break;
-                case 11:
+                case 12:
                     demoConcurrentSearch();
                     break;
-                case 12:
-                    updateAvailability();
                 default:
                     running = false;
             }
@@ -91,11 +92,11 @@ public class ConsoleMenu {
         printMenuLine(5, "[Coordinator]", "Search available teams for an incident");
         printMenuLine(6, "[Coordinator]", "Assign a rescue team");
         printMenuLine(7, "[Rescue Team]", "Update incident status");
-        printMenuLine(12, "[Coordinator]", "Update rescue team availability");
-        printMenuLine(8, "[Coordinator]", "Generate rescue report");
-        printMenuLine(9, "[Concurrency]", "Process multiple incoming reports");
-        printMenuLine(10, "[Concurrency]", "Calculate priorities concurrently");
-        printMenuLine(11, "[Concurrency]", "Search teams for all pending incidents");
+        printMenuLine(8, "[Coordinator]", "Update rescue team availability");
+        printMenuLine(9, "[Coordinator]", "Generate rescue report");
+        printMenuLine(10, "[Concurrency]", "Process multiple incoming reports");
+        printMenuLine(11, "[Concurrency]", "Calculate priorities concurrently");
+        printMenuLine(12, "[Concurrency]", "Search teams for all pending incidents");
         System.out.println(" 0. Exit");
     }
 
