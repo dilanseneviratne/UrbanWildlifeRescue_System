@@ -69,7 +69,7 @@ public class RescueTeamTest {
                 TestData.equipment("net"), true, 2);
         List<Equipment> missing = team.getMissingEquipment(TestData.equipment("net", "climbing equipment"));
         assertEquals(1, missing.size());
-        assertEquals("climibing equipment", missing.get(0).getName());
+        assertEquals("climbing equipment", missing.get(0).getName());
         assertFalse(team.hasEquipment(TestData.equipment("net", "climbing equipment")));
     }
 
