@@ -1,0 +1,124 @@
+2026-12-11 00:29:52 [INFO][main] Loaded 6 rescue team(s).
+2026-12-11 00:29:52 [INFO][main] Loaded 5 incident(s).
+2026-12-11 02:00:00 [INFO][main] Loaded 6 rescue team(s).
+2026-12-11 02:00:00 [INFO][main] Loaded 5 incident(s).
+2026-12-11 02:00:14 [INFO][main] Loaded 6 rescue team(s).
+2026-12-11 02:00:14 [INFO][main] Loaded 5 incident(s).
+2026-12-11 02:00:24 [INFO][main] Loaded 6 rescue team(s).
+2026-12-11 02:00:24 [INFO][main] Loaded 5 incident(s).
+2026-12-11 12:14:50 [INFO][main] New incident INC-0006 reported: INC-0006 | 1 x reptile ( TRAPPED )  | Mahengodalla watte Rd, Kahanthota Rd, Malabe | MEDIUM (39) | PENDING_ASSIGNMENT
+2026-12-11 13:24:44 [INFO][main] Loaded 6 rescue team(s).
+2026-12-11 13:24:44 [INFO][main] Loaded 6 incident(s).
+2026-12-11 13:25:46 [ERROR][main] InvalidTeamException: Team '6' was not found.
+2026-12-11 13:26:28 [INFO][main] Incident INC-0006 assigned to team T02
+2026-12-11 13:26:28 [INFO][main] Coordinator Coordinator assigned team T02 to INC-0006
+2026-12-11 17:24:03 [INFO][main] Team registered: T07 (AVAILABLE, workload 0/3)
+2026-12-11 17:24:03 [INFO][main] Coordinator Coordinator registered team T07
+2026-12-11 17:41:25 [ERROR][main] InvalidStatusException: Invalid Incident status ''. Use PENDING_ASSIGNMENT, ASSIGNED, IN_PROGRESS or COMPLETED. 
+2026-12-11 17:47:00 [INFO][main] Incident INC-0006 status changed from ASSIGNED to IN_PROGRESS
+2026-12-11 18:06:18 [INFO][main] Loaded 3 rescue team(s).
+2026-12-11 18:06:18 [INFO][main] Loaded 0 incident(s).
+2026-12-11 18:06:18 [INFO][main] New incident INC-0001 reported: INC-0001 | 1 x mammal ( INJURED )  | Kandy | MEDIUM (44) | PENDING_ASSIGNMENT
+2026-12-11 18:06:18 [INFO][main] Incident INC-0001 assigned to team T10
+2026-12-11 18:06:18 [INFO][main] Incident INC-0001 status changed from ASSIGNED to IN_PROGRESS
+2026-12-11 18:06:18 [INFO][main] Incident INC-0001 status changed from IN_PROGRESS to COMPLETED
+2026-12-11 18:06:18 [INFO][main] Loaded 3 rescue team(s).
+2026-12-11 18:06:18 [INFO][main] Loaded 0 incident(s).
+2026-12-11 18:06:18 [INFO][main] New incident INC-0001 reported: INC-0001 | 1 x mammal ( INJURED )  | Kandy | MEDIUM (44) | PENDING_ASSIGNMENT
+2026-12-11 18:06:18 [INFO][main] Loaded 3 rescue team(s).
+2026-12-11 18:06:18 [INFO][main] Loaded 0 incident(s).
+2026-12-11 18:06:18 [INFO][main] Loaded 3 rescue team(s).
+2026-12-11 18:06:18 [INFO][main] Loaded 0 incident(s).
+2026-12-11 18:06:18 [INFO][main] Loaded 3 rescue team(s).
+2026-12-11 18:06:18 [INFO][main] Loaded 0 incident(s).
+2026-12-11 18:06:18 [INFO][main] New incident INC-0001 reported: INC-0001 | 1 x mammal ( INJURED )  | Kandy | MEDIUM (44) | PENDING_ASSIGNMENT
+2026-12-11 18:06:18 [INFO][main] Loaded 3 rescue team(s).
+2026-12-11 18:06:18 [INFO][main] Loaded 0 incident(s).
+2026-12-11 18:06:18 [INFO][main] New incident INC-0001 reported: INC-0001 | 1 x mammal ( INJURED )  | Kandy | MEDIUM (44) | PENDING_ASSIGNMENT
+2026-12-11 18:06:18 [INFO][main] New incident INC-0002 reported: INC-0002 | 1 x mammal ( INJURED )  | Kandy | MEDIUM (44) | PENDING_ASSIGNMENT
+2026-12-11 18:06:18 [INFO][main] Loaded 3 rescue team(s).
+2026-12-11 18:06:18 [INFO][main] Loaded 0 incident(s).
+2026-12-11 18:06:18 [INFO][main] New incident INC-0001 reported: INC-0001 | 1 x mammal ( INJURED )  | Kandy | MEDIUM (44) | PENDING_ASSIGNMENT
+2026-12-11 18:06:18 [INFO][main] Incident INC-0001 assigned to team T10
+2026-12-11 18:06:18 [INFO][main] Loaded 3 rescue team(s).
+2026-12-11 18:06:18 [INFO][main] Loaded 0 incident(s).
+2026-12-11 18:06:18 [INFO][main] New incident INC-0001 reported: INC-0001 | 1 x mammal ( INJURED )  | Kandy | MEDIUM (44) | PENDING_ASSIGNMENT
+2026-12-11 18:06:18 [INFO][main] Incident INC-0001 assigned to team T10
+2026-12-11 18:06:18 [INFO][main] Loaded 3 rescue team(s).
+2026-12-11 18:06:18 [INFO][main] Loaded 1 incident(s).
+2026-12-11 18:06:18 [INFO][main] Loaded 3 rescue team(s).
+2026-12-11 18:06:18 [INFO][main] Loaded 0 incident(s).
+2026-12-11 18:06:18 [INFO][main] New incident INC-0001 reported: INC-0001 | 1 x mammal ( INJURED )  | Kandy | MEDIUM (44) | PENDING_ASSIGNMENT
+2026-12-11 18:06:18 [INFO][main] Incident INC-0001 assigned to team T10
+2026-12-11 18:06:18 [INFO][main] Loaded 1 rescue team(s).
+2026-12-11 18:06:18 [INFO][main] Loaded 0 incident(s).
+2026-12-11 18:06:18 [INFO][Report-Thread-1] New incident INC-0001 reported: INC-0001 | 1 x bird ( INJURED )  | Road 1 | CRITICAL (84) | PENDING_ASSIGNMENT
+2026-12-11 18:06:18 [INFO][Report-Thread-2] New incident INC-0002 reported: INC-0002 | 1 x bird ( INJURED )  | Road 2 | CRITICAL (84) | PENDING_ASSIGNMENT
+2026-12-11 18:06:18 [INFO][Report-Thread-14] New incident INC-0014 reported: INC-0014 | 1 x bird ( INJURED )  | Road 14 | CRITICAL (84) | PENDING_ASSIGNMENT
+2026-12-11 18:06:18 [INFO][Report-Thread-3] New incident INC-0003 reported: INC-0003 | 1 x bird ( INJURED )  | Road 3 | CRITICAL (84) | PENDING_ASSIGNMENT
+2026-12-11 18:06:18 [INFO][Report-Thread-17] New incident INC-0020 reported: INC-0020 | 1 x bird ( INJURED )  | Road 17 | CRITICAL (84) | PENDING_ASSIGNMENT
+2026-12-11 18:06:18 [INFO][Report-Thread-7] New incident INC-0004 reported: INC-0004 | 1 x bird ( INJURED )  | Road 7 | CRITICAL (84) | PENDING_ASSIGNMENT
+2026-12-11 18:06:18 [INFO][Report-Thread-5] New incident INC-0005 reported: INC-0005 | 1 x bird ( INJURED )  | Road 5 | CRITICAL (84) | PENDING_ASSIGNMENT
+2026-12-11 18:06:18 [INFO][Report-Thread-6] New incident INC-0006 reported: INC-0006 | 1 x bird ( INJURED )  | Road 6 | CRITICAL (84) | PENDING_ASSIGNMENT
+2026-12-11 18:06:18 [INFO][Report-Thread-4] New incident INC-0007 reported: INC-0007 | 1 x bird ( INJURED )  | Road 4 | CRITICAL (84) | PENDING_ASSIGNMENT
+2026-12-11 18:06:18 [INFO][Report-Thread-8] New incident INC-0008 reported: INC-0008 | 1 x bird ( INJURED )  | Road 8 | CRITICAL (84) | PENDING_ASSIGNMENT
+2026-12-11 18:06:18 [INFO][Report-Thread-9] New incident INC-0009 reported: INC-0009 | 1 x bird ( INJURED )  | Road 9 | CRITICAL (84) | PENDING_ASSIGNMENT
+2026-12-11 18:06:18 [INFO][Report-Thread-10] New incident INC-0010 reported: INC-0010 | 1 x bird ( INJURED )  | Road 10 | CRITICAL (84) | PENDING_ASSIGNMENT
+2026-12-11 18:06:18 [INFO][Report-Thread-11] New incident INC-0011 reported: INC-0011 | 1 x bird ( INJURED )  | Road 11 | CRITICAL (84) | PENDING_ASSIGNMENT
+2026-12-11 18:06:18 [INFO][Report-Thread-12] New incident INC-0012 reported: INC-0012 | 1 x bird ( INJURED )  | Road 12 | CRITICAL (84) | PENDING_ASSIGNMENT
+2026-12-11 18:06:18 [INFO][Report-Thread-13] New incident INC-0013 reported: INC-0013 | 1 x bird ( INJURED )  | Road 13 | CRITICAL (84) | PENDING_ASSIGNMENT
+2026-12-11 18:06:18 [INFO][Report-Thread-15] New incident INC-0015 reported: INC-0015 | 1 x bird ( INJURED )  | Road 15 | CRITICAL (84) | PENDING_ASSIGNMENT
+2026-12-11 18:06:18 [INFO][Report-Thread-19] New incident INC-0016 reported: INC-0016 | 1 x bird ( INJURED )  | Road 19 | CRITICAL (84) | PENDING_ASSIGNMENT
+2026-12-11 18:06:18 [INFO][Report-Thread-20] New incident INC-0017 reported: INC-0017 | 1 x bird ( INJURED )  | Road 20 | CRITICAL (84) | PENDING_ASSIGNMENT
+2026-12-11 18:06:18 [INFO][Report-Thread-18] New incident INC-0018 reported: INC-0018 | 1 x bird ( INJURED )  | Road 18 | CRITICAL (84) | PENDING_ASSIGNMENT
+2026-12-11 18:06:18 [INFO][Report-Thread-16] New incident INC-0019 reported: INC-0019 | 1 x bird ( INJURED )  | Road 16 | CRITICAL (84) | PENDING_ASSIGNMENT
+2026-12-11 18:06:18 [INFO][main] Loaded 1 rescue team(s).
+2026-12-11 18:06:18 [INFO][main] Loaded 0 incident(s).
+2026-12-11 18:06:18 [INFO][Report-Thread-1] New incident INC-0001 reported: INC-0001 | 1 x bird ( INJURED )  | Road 1 | CRITICAL (84) | PENDING_ASSIGNMENT
+2026-12-11 18:06:18 [INFO][Report-Thread-3] New incident INC-0002 reported: INC-0002 | 1 x bird ( INJURED )  | Road 2 | CRITICAL (84) | PENDING_ASSIGNMENT
+2026-12-11 18:06:18 [INFO][main] Loaded 1 rescue team(s).
+2026-12-11 18:06:18 [INFO][main] Loaded 0 incident(s).
+2026-12-11 18:06:18 [INFO][main] New incident INC-0001 reported: INC-0001 | 1 x bird ( INJURED )  | Road 1 | CRITICAL (84) | PENDING_ASSIGNMENT
+2026-12-11 18:06:18 [INFO][main] New incident INC-0002 reported: INC-0002 | 1 x bird ( INJURED )  | Road 2 | CRITICAL (84) | PENDING_ASSIGNMENT
+2026-12-11 18:06:18 [INFO][main] New incident INC-0003 reported: INC-0003 | 1 x bird ( INJURED )  | Road 3 | CRITICAL (84) | PENDING_ASSIGNMENT
+2026-12-11 18:06:18 [INFO][main] New incident INC-0004 reported: INC-0004 | 1 x bird ( INJURED )  | Road 4 | CRITICAL (84) | PENDING_ASSIGNMENT
+2026-12-11 18:06:18 [INFO][main] New incident INC-0005 reported: INC-0005 | 1 x bird ( INJURED )  | Road 5 | CRITICAL (84) | PENDING_ASSIGNMENT
+2026-12-11 18:06:18 [INFO][main] Loaded 1 rescue team(s).
+2026-12-11 18:06:18 [INFO][main] Loaded 0 incident(s).
+2026-12-11 18:06:18 [INFO][main] New incident INC-0001 reported: INC-0001 | 1 x bird ( INJURED )  | Road 1 | CRITICAL (84) | PENDING_ASSIGNMENT
+2026-12-11 18:06:18 [INFO][main] New incident INC-0002 reported: INC-0002 | 1 x bird ( INJURED )  | Road 2 | CRITICAL (84) | PENDING_ASSIGNMENT
+2026-12-11 18:06:18 [INFO][main] New incident INC-0003 reported: INC-0003 | 1 x bird ( INJURED )  | Road 3 | CRITICAL (84) | PENDING_ASSIGNMENT
+2026-12-11 18:06:18 [INFO][main] New incident INC-0004 reported: INC-0004 | 1 x bird ( INJURED )  | Road 4 | CRITICAL (84) | PENDING_ASSIGNMENT
+2026-12-11 18:06:18 [INFO][main] Loaded 1 rescue team(s).
+2026-12-11 18:06:18 [INFO][main] Loaded 0 incident(s).
+2026-12-11 19:16:56 [INFO][main] Loaded 7 rescue team(s).
+2026-12-11 19:16:56 [INFO][main] Loaded 6 incident(s).
+2026-12-11 21:42:07 [INFO][main] Loaded 7 rescue team(s).
+2026-12-11 21:42:07 [INFO][main] Loaded 6 incident(s).
+2026-12-11 22:05:19 [INFO][main] Loaded 7 rescue team(s).
+2026-12-11 22:05:19 [INFO][main] Loaded 6 incident(s).
+2026-12-11 22:13:17 [INFO][main] Report generated: rescue_report.txt
+2026-12-11 22:25:32 [INFO][main] Team registered: T08 (UNAVAILABLE, workload 0/3)
+2026-12-11 22:25:32 [INFO][main] Coordinator Coordinator registered team T08
+2026-12-11 22:26:22 [INFO][main] Loaded 8 rescue team(s).
+2026-12-11 22:26:22 [INFO][main] Loaded 6 incident(s).
+2026-12-11 22:26:34 [INFO][main] Loaded 7 rescue team(s).
+2026-12-11 22:26:34 [INFO][main] Loaded 6 incident(s).
+2026-12-11 22:28:15 [INFO][main] Team registered: T08 (UNAVAILABLE, workload 0/3)
+2026-12-11 22:28:15 [INFO][main] Coordinator Coordinator registered team T08
+2026-12-11 22:30:45 [INFO][main] Team T03 status updated to UNAVAILABLE
+2026-12-11 22:30:45 [INFO][main] Coordinator Coordinator updated availability of team T03
+2026-12-11 22:30:45 [INFO][main] Report generated: rescue_report.txt
+2026-12-11 22:33:40 [ERROR][main] InvalidTeamException: Cannot mark team T05 as UNAVAILABLE while it has 1 active incident(s). Complete its assigned incidents first.
+2026-12-11 22:33:40 [INFO][main] Report generated: rescue_report.txt
+2026-12-11 22:34:21 [INFO][main] Team T08 status updated to AVAILABLE
+2026-12-11 22:34:21 [INFO][main] Coordinator Coordinator updated availability of team T08
+2026-12-11 22:34:21 [INFO][main] Report generated: rescue_report.txt
+2026-12-11 22:35:12 [INFO][Report-Thread-1] New incident INC-0007 reported: INC-0007 | 2 x bird ( INJURED )  | Duplication Road Colombo 04 | CRITICAL (88) | PENDING_ASSIGNMENT
+2026-12-11 22:35:12 [INFO][Report-Thread-3] New incident INC-0009 reported: INC-0009 | 1 x reptile ( DISPLACED )  | Garden in Kandy | LOW (24) | PENDING_ASSIGNMENT
+2026-12-11 22:35:12 [INFO][Report-Thread-2] New incident INC-0008 reported: INC-0008 | 1 x mammal ( TRAPPED )  | Construction site Nugegoda | CRITICAL (79) | PENDING_ASSIGNMENT
+2026-12-11 22:59:11 [INFO][Report-Thread-3] New incident INC-0011 reported: INC-0011 | 1 x reptile ( DISPLACED )  | Garden in Kandy | LOW (24) | PENDING_ASSIGNMENT
+2026-12-11 22:59:11 [INFO][Report-Thread-1] New incident INC-0010 reported: INC-0010 | 2 x bird ( INJURED )  | Duplication Road Colombo 04 | CRITICAL (88) | PENDING_ASSIGNMENT
+2026-12-11 22:59:11 [INFO][Report-Thread-2] New incident INC-0012 reported: INC-0012 | 1 x mammal ( TRAPPED )  | Construction site Nugegoda | CRITICAL (79) | PENDING_ASSIGNMENT
+2026-12-11 23:11:13 [INFO][main] Loaded 8 rescue team(s).
+2026-12-11 23:11:13 [INFO][main] Loaded 12 incident(s).
