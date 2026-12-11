@@ -459,7 +459,7 @@ public class ConsoleMenu {
         }
         System.out.println("\nRescue Team");
         printTeamTable(list);
-        String teamId = readLine("\nnEnter the team ID to update (or press Enter to cancel): ");
+        String teamId = readLine("\nEnter the team ID to update (or press Enter to cancel): ");
         if (teamId.isEmpty()) {
             return;
         }
@@ -467,7 +467,7 @@ public class ConsoleMenu {
             RescueTeam team = manager.findTeam(teamId);
             System.out.println("Current status of " + team.getTeamId() + ": " + team.getStatus()
                     + " (workload " + team.getCurrentWorkload() + "/" + team.getMaxIncidents() + ")");
-            String availableText = askUntilValid("Set team available for duty? (yes/no)", "yesNo");
+            String availableText = askUntilValid("Set team available for duty? (yes/no): ", "yesNo");
             boolean available = Validator.yesNo(availableText);
             coordinator.updateTeamAvailability(team.getTeamId(), available);
             System.out.println("Team " + team.getTeamId() + " status is now " + team.getStatus() + ".");
