@@ -6,7 +6,7 @@ public class Equipment {
     private final String name;
 
     public  Equipment(String name) {
-        this.name = name;
+        this.name = name.trim().toLowerCase();
     }
     public String getName() {
         return this.name;
