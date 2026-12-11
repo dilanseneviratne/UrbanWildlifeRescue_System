@@ -100,7 +100,7 @@ public class ConsoleMenu {
         System.out.printf("%2d. %-19s %s%n", number, role, text);
     }
 
-    // ----- input helpers -----
+    // input helpers
 
     private String readLine(String prompt) {
         System.out.print(prompt);
@@ -231,7 +231,7 @@ public class ConsoleMenu {
         }
     }
 
-    // ----- menu actions -----
+    // menu actions
 
     /** Use case: Report Incident. */
     private void reportIncident() {
@@ -401,7 +401,7 @@ public class ConsoleMenu {
         }
     }
 
-    // ----- concurrency demonstrations -----
+    // concurrency demonstrations
 
     private void demoConcurrentReports() {
         System.out.println("\nThis will submit 5 sample reports at the same time (2 of them are invalid on purpose).");
