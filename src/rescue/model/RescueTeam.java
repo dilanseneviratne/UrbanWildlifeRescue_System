@@ -22,18 +22,21 @@ public class RescueTeam {
             throw new InvalidTeamException("Team ID cannot be null or empty");
         }
         if (members.isEmpty()){
-            throw new InvalidTeamException("Team " + teamId + " must handle at least one animal category.");
+            throw new InvalidTeamException("Team " + teamId + " must have at least one member.");
         }
         if (animalTypes.isEmpty()){
-            throw new InvalidTeamException("Team \" + teamId + \" must handle at least one animal category.");
+            throw new InvalidTeamException("Team " + teamId + " must handle at least one animal category.");
         }
         if (skills.isEmpty()){
-            throw new InvalidTeamException("Team \" + teamId + \" must have at least one rescue skill.");
+            throw new InvalidTeamException("Team " + teamId + " must have at least one rescue skill.");
+        }
+        if (maxIncidents < 1){
+            throw new InvalidTeamException("Maximum simultaneous incidents must be at least 1.");
         }
         if (currentWorkload < 0 || currentWorkload > maxIncidents){
-            throw new InvalidTeamException("Current workload of team \" + teamId + \" is invalid.");
+            throw new InvalidTeamException("Current workload of team " + teamId + " is invalid.");
         }
-        this.teamId = teamId;
+        this.teamId = teamId.trim().toUpperCase();
         this.members = new ArrayList<>(members);
         this.animalTypes = new ArrayList<>();
         for (String type : animalTypes){
@@ -51,11 +54,11 @@ public class RescueTeam {
         this.maxIncidents = maxIncidents;
         this.currentWorkload = currentWorkload;
 
-//        keep the status consistent with the workload
+        //  keep the status consistent with the workload
         if (status == TeamStatus.UNAVAILABLE){
             this.status = TeamStatus.UNAVAILABLE;
         } else if (currentWorkload >0) {
-            this.status = TeamStatus.AVAILABLE;
+            this.status = TeamStatus.ASSIGNED;
         } else  {
             this.status = TeamStatus.AVAILABLE;
         }
