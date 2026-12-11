@@ -13,18 +13,24 @@ import java.util.List;
 public class TeamMatcher {
 //    skills needed to rescue the animals
     public String getRequiredSkill(Condition condition){
-        switch(condition){
-            case INJURED : return "first aid";
-            case TRAPPED: return "extracting";
-            case DISPLACED: return "relocation";
-            default: return "animal care";
+        switch (condition){
+            case INJURED :
+                return "first aid";
+            case TRAPPED:
+                return "extraction";
+            case DISPLACED:
+                return "relocation";
+            default:
+                return "animal care";
         }
     }
 
     public boolean isSuitable(RescueTeam team, RescueIncident incident){
         Animal animal = incident.getAnimal();
-        return team.isAvailable() && team.canHandle(animal.getType()) & team.hasSkill(animal.getType()) &&
-                team.hasEquipment(incident.getSpecialRequirements());
+        return team.isAvailable()
+                && team.canHandle(animal.getType())
+                && team.hasSkill(getRequiredSkill(animal.getCondition()))
+                && team.hasEquipment(incident.getSpecialRequirements());
     }
 
     public List<RescueTeam> findSuitableTeams(RescueIncident incident, List<RescueTeam> teams){
