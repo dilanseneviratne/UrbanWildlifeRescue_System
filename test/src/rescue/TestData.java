@@ -67,6 +67,7 @@ public class TestData {
         File incidents = new File(folder, "incidents.csv");
         File teams = new File(folder, "teams.csv");
         writeFile(incidents, INCIDENT_HEADER);
+        writeFile(teams, TEAM_HEADER, teamRows);
         FileManager fileManager = new FileManager(incidents.getPath(), teams.getPath(),
                 new File(folder, "report.txt").getPath());
         IncidentManager manager = new IncidentManager(fileManager);
