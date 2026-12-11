@@ -113,13 +113,13 @@ public class RescueTeam {
     }
 
     public List<Equipment> getMissingEquipment(List<Equipment> required){
-        List<Equipment> missing = new ArrayList<Equipment>(required);
-        for (Equipment item : required ){
+        List<Equipment> missing = new ArrayList<Equipment>();
+        for (Equipment item : required){
             if (!hasEquipment(item)){
                 missing.add(item);
             }
         }
-        return  missing;
+        return missing;
     }
 
     /** A team can take a new incident if it is not unavailable and has not reached its maximum.*/
