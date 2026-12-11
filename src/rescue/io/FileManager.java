@@ -42,25 +42,25 @@ public class FileManager {
     }
 
     // sample data
-//    public synchronized void createSampleFilesIfMissing() throws FileOperationException {
-//        if (!new File(teamFile).exists()) {
-//            List<String> lines = new ArrayList<String>();
-//            lines.add(TEAM_HEADER);
-//            lines.add("T01,Nimal|Kasun,bird|mammal,first aid|extraction,animal carrier|climbing equipment,ASSIGNED,2,1");
-//            lines.add("T02,Sanduni|Ruwan|Dilini,reptile|mammal,extraction|relocation,snake hook|animal carrier,AVAILABLE,2,0");
-//            lines.add("T03,Amali|Tharindu,bird,first aid|animal care|relocation,animal carrier|net,AVAILABLE,3,0");
-//            lines.add("T04,Pasan|Chamodi,mammal|reptile|bird,extraction|first aid,climbing equipment|net|animal carrier,UNAVAILABLE,2,0");
-//            writeLines(teamFile, lines);
-//        }
-//        if (!new File(incidentFile).exists()) {
-//            List<String> lines = new ArrayList<String>();
-//            lines.add(INCIDENT_HEADER);
-//            lines.add("INC-0001,bird,injured,Galle Road Colombo 03,1,yes,animal carrier,0771234567,84,CRITICAL,ASSIGNED,T01");
-//            lines.add("INC-0002,mammal,trapped,Rooftop of Lake View Apartments,2,no,climbing equipment|animal carrier,0712345678,53,HIGH,PENDING_ASSIGNMENT,");
-//            lines.add("INC-0003,reptile,displaced,Viharamahadevi Park,1,no,,0759876543,24,LOW,COMPLETED,T02");
-//            writeLines(incidentFile, lines);
-//        }
-//    }
+    public synchronized void createSampleFilesIfMissing() throws FileOperationException {
+        if (!new File(teamFile).exists()) {
+            List<String> lines = new ArrayList<String>();
+            lines.add(TEAM_HEADER);
+            lines.add("T01,Nimal|Kasun,bird|mammal,first aid|extraction,animal carrier|climbing equipment,ASSIGNED,2,1");
+            lines.add("T02,Sanduni|Ruwan|Dilini,reptile|mammal,extraction|relocation,snake hook|animal carrier,AVAILABLE,2,0");
+            lines.add("T03,Amali|Tharindu,bird,first aid|animal care|relocation,animal carrier|net,AVAILABLE,3,0");
+            lines.add("T04,Pasan|Chamodi,mammal|reptile|bird,extraction|first aid,climbing equipment|net|animal carrier,UNAVAILABLE,2,0");
+            writeLines(teamFile, lines);
+        }
+        if (!new File(incidentFile).exists()) {
+            List<String> lines = new ArrayList<String>();
+            lines.add(INCIDENT_HEADER);
+            lines.add("INC-0001,bird,injured,Galle Road Colombo 03,1,yes,animal carrier,0771234567,84,CRITICAL,ASSIGNED,T01");
+            lines.add("INC-0002,mammal,trapped,Rooftop of Lake View Apartments,2,no,climbing equipment|animal carrier,0712345678,53,HIGH,PENDING_ASSIGNMENT,");
+            lines.add("INC-0003,reptile,displaced,Viharamahadevi Park,1,no,,0759876543,24,LOW,COMPLETED,T02");
+            writeLines(incidentFile, lines);
+        }
+    }
 
     public synchronized List<RescueIncident> loadIncidents(List<RescueTeam> teams) throws FileOperationException {
         warnings.clear();
