@@ -45,7 +45,7 @@ public class PriorityCalculator {
     public int calculateScore(RescueIncident incident) {
         int score = conditionPoints(incident.getAnimal().getCondition());
         if (incident.isImmediateDanger()){
-            score =+ 30;
+            score += 30;
         }
         score += Math.min(incident.getAnimal().getCount(), 5) * 4;
         score += locationRiskPoints(incident.getLocation());
