@@ -38,7 +38,7 @@ public class ConsoleMenu {
         boolean running = true;
         while (running) {
             showMenu();
-            int choice = readInt("Enter your choice: ", 0, 11);
+            int choice = readInt("Enter your choice: ", 0, 12);
             switch (choice) {
                 case 1:
                     reportIncident();
@@ -63,6 +63,7 @@ public class ConsoleMenu {
                     break;
                 case 8:
                     updateAvailability();
+                    break;
 
                 case 9:
                     generateReport();
