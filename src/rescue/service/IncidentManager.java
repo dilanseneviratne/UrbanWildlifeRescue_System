@@ -257,7 +257,7 @@ public class IncidentManager {
      */
     public synchronized void updateTeamAvailability(String teamId, boolean available) throws RescueException{
         RescueTeam team = findTeam(teamId);
-        team.seatAvailability(available);
+        team.setAvailability(available);
         saveTeams();
         AppLogger.log("INFO", "Team " + team.getTeamId() + " status updated to " + team.getStatus());
     }

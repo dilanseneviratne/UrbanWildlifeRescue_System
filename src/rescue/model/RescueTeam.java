@@ -154,7 +154,7 @@ public class RescueTeam {
     /**
      * Updates team on-duty/off-duty availability (cannot go UNAVAILABLE with active workload)
      */
-    public synchronized void seatAvailability(boolean available) throws InvalidTeamException{
+    public synchronized void setAvailability(boolean available) throws InvalidTeamException{
         if (!available && currentWorkload > 0){
             throw new InvalidTeamException("Cannot mark team " + teamId
                 + " as UNAVAILABLE while it has " + currentWorkload
