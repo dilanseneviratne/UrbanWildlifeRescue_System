@@ -40,12 +40,17 @@ public class Validator {
         return n;
     }
 
-    public static String location(String text) throws MissingLocationException{
-        String l = clean(text);
-        if (l.isEmpty()){
-            throw new MissingLocationException("Location is missing. Please enter the approximate location.");
+    public static int location(String text) throws RescueException{
+        int n;
+        try{
+            n = Integer.parseInt(clean(text));
+        } catch(NumberFormatException e){
+            throw new RescueException("Number of locations must be a whole number.");
         }
-        return l;
+        if (n < 1 || n > 100){
+            throw new RescueException("Number of locations must be between 1 and 100.");
+        }
+        return n;
     }
 
     public static boolean yesNo(String text) throws RescueException{
