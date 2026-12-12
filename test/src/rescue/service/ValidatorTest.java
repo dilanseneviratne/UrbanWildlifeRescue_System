@@ -67,7 +67,7 @@ public class ValidatorTest {
         Validator.contact("12ab");
     }
 
-    /** UT-21: a team ID that is too short is rejected; a valid one becomes upper case. */
+    /** UT-21: a team ID that is too short or has lowercase letters is rejected; a valid uppercase one is accepted. */
     @Test
     public void teamIdRules() throws Exception {
         assertEquals("T05", Validator.teamId("T05"));
@@ -78,5 +78,13 @@ public class ValidatorTest {
             rejected = true;
         }
         assertTrue(rejected);
+
+        boolean lowercaseRejected = false;
+        try {
+            Validator.teamId("t05");
+        } catch (InvalidTeamException e) {
+            lowercaseRejected = true;
+        }
+        assertTrue(lowercaseRejected);
     }
 }
