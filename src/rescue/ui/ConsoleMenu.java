@@ -15,6 +15,7 @@ import rescue.model.RescueTeam;
 import rescue.service.IncidentManager;
 import rescue.service.RescueCoordinator;
 import rescue.service.Validator;
+import rescue.exceptions.InvalidTeamException;
 
 /** Console-based menu interface for the Urban Wildlife Rescue Coordination System. */
 public class ConsoleMenu {
@@ -167,7 +168,10 @@ public class ConsoleMenu {
                 Validator.contact(text);
                 break;
             case "teamId":
-                Validator.teamId(text);
+                String validId = Validator.teamId(text);
+                if (manager.teamExists(validId)) {
+                    throw new InvalidTeamException("Team ID " + validId + " already exists.");
+                }
                 break;
             case "teamMembers":
                 Validator.teamMembers(text);

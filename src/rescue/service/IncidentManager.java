@@ -145,6 +145,16 @@ public class IncidentManager {
         throw new InvalidTeamException("Team '" + wanted + "' was not found.");
     }
 
+    public boolean teamExists(String id){
+        String wanted = id == null ? "" : id.trim();
+        for (RescueTeam t : getTeams()){
+            if(t.getTeamId().equalsIgnoreCase(wanted)){
+                return  true;
+            }
+        }
+        return false;
+    }
+
     private synchronized String generateIncidentId() {
         idCounter++;
         return "INC-" + String.format("%04d", idCounter);
