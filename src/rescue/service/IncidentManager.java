@@ -128,7 +128,7 @@ public class IncidentManager {
     public RescueIncident findIncident(String id) throws RescueException {
         String wanted = id == null ? "" : id.trim();
         for (RescueIncident i : getIncidents()) {
-            if (i.getIncidentId().equalsIgnoreCase(wanted)) {
+            if (i.getIncidentId().equals(wanted)) {
                 return i;
             }
         }
@@ -138,7 +138,7 @@ public class IncidentManager {
     public RescueTeam findTeam(String id) throws InvalidTeamException {
         String wanted = id == null ? "" : id.trim();
         for (RescueTeam t : getTeams()) {
-            if (t.getTeamId().equalsIgnoreCase(wanted)) {
+            if (t.getTeamId().equals(wanted)) {
                 return t;
             }
         }
@@ -148,7 +148,7 @@ public class IncidentManager {
     public boolean teamExists(String id){
         String wanted = id == null ? "" : id.trim();
         for (RescueTeam t : getTeams()){
-            if(t.getTeamId().equalsIgnoreCase(wanted)){
+            if(t.getTeamId().equals(wanted)){
                 return  true;
             }
         }
@@ -163,7 +163,7 @@ public class IncidentManager {
     private void addIncident(RescueIncident incident) throws DuplicateIncidentException {
         synchronized (incidents) {
             for (RescueIncident existing : incidents) {
-                if (existing.getIncidentId().equalsIgnoreCase(incident.getIncidentId())) {
+                if (existing.getIncidentId().equals(incident.getIncidentId())) {
                     throw new DuplicateIncidentException("Incident ID " + incident.getIncidentId() + " already exists.");
                 }
             }

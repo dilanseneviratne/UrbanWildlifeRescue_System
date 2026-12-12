@@ -70,7 +70,7 @@ public class ValidatorTest {
     /** UT-21: a team ID that is too short is rejected; a valid one becomes upper case. */
     @Test
     public void teamIdRules() throws Exception {
-        assertEquals("T05", Validator.teamId("t05"));
+        assertEquals("T05", Validator.teamId("T05"));
         boolean rejected = false;
         try {
             Validator.teamId("T");

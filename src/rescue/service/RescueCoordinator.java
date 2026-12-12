@@ -40,6 +40,6 @@ public class RescueCoordinator {
 
     public void updateTeamAvailability(String teamId, boolean availability) throws  RescueException{
         manager.updateTeamAvailability(teamId, availability);
-        AppLogger.log("INFO", "Coordinator " + name + " updated availability of team " + teamId.toUpperCase());
+        AppLogger.log("INFO", "Coordinator " + name + " updated availability of team " + teamId);
     }
 }

@@ -374,7 +374,7 @@ public class ConsoleMenu {
                 return;
             }
             coordinator.assignTeam(incident.getIncidentId(), teamId);
-            System.out.println("Team " + teamId.toUpperCase() + " has been assigned to "
+            System.out.println("Team " + teamId + " has been assigned to "
                     + incident.getIncidentId() + ". Status is now " + incident.getStatus() + ".");
         } catch (RescueException e) {
             showError(e);

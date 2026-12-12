@@ -110,7 +110,7 @@ public class FileManager {
         }
         PriorityLevel level = PriorityLevel.fromString(p[9].trim());
         IncidentStatus status = IncidentStatus.fromString(p[10].trim());
-        String teamId = p[11].trim().isEmpty() ? null : p[11].trim().toUpperCase();
+        String teamId = p[11].trim().isEmpty() ? null : p[11].trim();
         if (status != IncidentStatus.PENDING_ASSIGNMENT && teamId == null){
             throw new InvalidCSVDataException("incident " + p[0] + " has status " + status + " but no team ID");
         }

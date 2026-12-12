@@ -121,14 +121,15 @@ public class Validator {
         String t = clean(text);
         boolean valid = t.length() >= 2 && t.length() <= 10;
         for (int i = 0; i < t.length(); i++){
-            if (!Character.isLetterOrDigit(t.charAt(i))){
+            char c = t.charAt(i);
+            if (Character.isUpperCase(c) || Character.isDigit(c)){
                 valid = false;
             }
         }
         if (!valid){
             throw new InvalidTeamException("Team ID must be 2-10 letters or digits (e.g. T08).");
         }
-        return t.toUpperCase();
+        return t;
     }
 
     public static List<String> teamMembers(String text) throws InvalidTeamException{
