@@ -2,6 +2,7 @@ package rescue.model;
 
 import rescue.exceptions.InvalidTeamException;
 import rescue.exceptions.TeamUnavailableException;
+import rescue.service.Validator;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -16,13 +17,11 @@ public class RescueTeam {
     private final int maxIncidents;
     private int currentWorkload;
 
-    public RescueTeam(String teamId, List<String> members, List<String> animalTypes, List<String> skills, List<Equipment> equipment,
+     public RescueTeam(String teamId, List<String> members, List<String> animalTypes, List<String> skills, List<Equipment> equipment,
         TeamStatus status, int maxIncidents, int currentWorkload) throws InvalidTeamException {
-        if (teamId == null || teamId.trim().isEmpty()){
-            throw new InvalidTeamException("Team ID cannot be null or empty");
-        }
-        if (members.isEmpty()){
-            throw new InvalidTeamException("Team " + teamId + " must have at least one member.");
+        String validId = Validator.teamId(teamId);
+        if (members.isEmpty()) {
+            throw new InvalidTeamException("Team " + validId + " must have at least one member.");
         }
         if (animalTypes.isEmpty()){
             throw new InvalidTeamException("Team " + teamId + " must handle at least one animal category.");
@@ -36,7 +35,7 @@ public class RescueTeam {
         if (currentWorkload < 0 || currentWorkload > maxIncidents){
             throw new InvalidTeamException("Current workload of team " + teamId + " is invalid.");
         }
-        this.teamId = teamId.trim().toUpperCase();
+        this.teamId = validId;
         this.members = new ArrayList<>(members);
         this.animalTypes = new ArrayList<>();
         for (String type : animalTypes){
