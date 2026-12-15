@@ -1,13 +1,26 @@
 URBAN WILDLIFE RESCUE - INCIDENT REPORT
-Generated: 2026-12-11 22:34:21
-Total incidents: 6   Completed: 1   Pending: 5
+Generated: 2026-12-15 19:34:26
+Total incidents: 19   Completed: 2   Pending: 17
 
-COMPLETED INCIDENTS (1)
+COMPLETED INCIDENTS (2)
+  INC-0001 | 1 x bird ( INJURED )  | Galle Road Colombo 03 | CRITICAL | team T01
   INC-0003 | 1 x reptile ( DISPLACED )  | Viharamahadevi Park | LOW | team T02
 
-PENDING INCIDENTS (5)
-  INC-0001 | 1 x bird ( INJURED )  | Galle Road Colombo 03 | CRITICAL (84) | ASSIGNED | team T01
-  INC-0005 | 2 x mammal ( INJURED )  | wattala | CRITICAL (78) | ASSIGNED | team T05
+PENDING INCIDENTS (17)
+  INC-0007 | 2 x bird ( INJURED )  | Duplication Road Colombo 04 | CRITICAL (88) | PENDING_ASSIGNMENT | no team yet
+  INC-0010 | 2 x bird ( INJURED )  | Duplication Road Colombo 04 | CRITICAL (88) | PENDING_ASSIGNMENT | no team yet
+  INC-0013 | 2 x bird ( INJURED )  | Duplication Road Colombo 04 | CRITICAL (88) | PENDING_ASSIGNMENT | no team yet
+  INC-0016 | 2 x bird ( INJURED )  | Duplication Road Colombo 04 | CRITICAL (88) | PENDING_ASSIGNMENT | no team yet
+  INC-0008 | 1 x mammal ( TRAPPED )  | Construction site Nugegoda | CRITICAL (79) | PENDING_ASSIGNMENT | no team yet
+  INC-0012 | 1 x mammal ( TRAPPED )  | Construction site Nugegoda | CRITICAL (79) | PENDING_ASSIGNMENT | no team yet
+  INC-0015 | 1 x mammal ( TRAPPED )  | Construction site Nugegoda | CRITICAL (79) | PENDING_ASSIGNMENT | no team yet
+  INC-0017 | 1 x mammal ( TRAPPED )  | Construction site Nugegoda | CRITICAL (79) | PENDING_ASSIGNMENT | no team yet
+  INC-0005 | 2 x mammal ( INJURED )  | wattala | CRITICAL (78) | IN_PROGRESS | team T05
   INC-0004 | 4 x mammal ( INJURED )  | seeduwa | HIGH (56) | ASSIGNED | team T01
   INC-0002 | 2 x mammal ( TRAPPED )  | Rooftop of Lake View Apartments | HIGH (53) | PENDING_ASSIGNMENT | no team yet
   INC-0006 | 1 x reptile ( TRAPPED )  | Mahengodalla watte Rd; Kahanthota Rd; Malabe | MEDIUM (39) | IN_PROGRESS | team T02
+  INC-0019 | 1 x mammal ( DISPLACED )  | mattegoda; kottawa | LOW (29) | PENDING_ASSIGNMENT | no team yet
+  INC-0009 | 1 x reptile ( DISPLACED )  | Garden in Kandy | LOW (24) | PENDING_ASSIGNMENT | no team yet
+  INC-0011 | 1 x reptile ( DISPLACED )  | Garden in Kandy | LOW (24) | PENDING_ASSIGNMENT | no team yet
+  INC-0014 | 1 x reptile ( DISPLACED )  | Garden in Kandy | LOW (24) | PENDING_ASSIGNMENT | no team yet
+  INC-0018 | 1 x reptile ( DISPLACED )  | Garden in Kandy | LOW (24) | PENDING_ASSIGNMENT | no team yet

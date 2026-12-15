@@ -1,9 +1,9 @@
 incidentId,animalType,condition,location,animalCount,immediateDanger,specialRequirements,reporterContact,priorityScore,priorityLevel,status,assignedTeamId
-INC-0001,bird,INJURED,Galle Road Colombo 03,1,yes,animal carrier,0771234567,84,CRITICAL,ASSIGNED,T01
+INC-0001,bird,INJURED,Galle Road Colombo 03,1,yes,animal carrier,0771234567,84,CRITICAL,COMPLETED,T01
 INC-0002,mammal,TRAPPED,Rooftop of Lake View Apartments,2,no,climbing equipment|animal carrier,0712345678,53,HIGH,PENDING_ASSIGNMENT,
 INC-0003,reptile,DISPLACED,Viharamahadevi Park,1,no,,0759876543,24,LOW,COMPLETED,T02
 INC-0004,mammal,INJURED,seeduwa,4,no,,0714182326,56,HIGH,ASSIGNED,T01
-INC-0005,mammal,INJURED,wattala,2,yes,,0714185659,78,CRITICAL,ASSIGNED,T05
+INC-0005,mammal,INJURED,wattala,2,yes,,0714185659,78,CRITICAL,IN_PROGRESS,T05
 INC-0006,reptile,TRAPPED,Mahengodalla watte Rd; Kahanthota Rd; Malabe,1,no,animal carrier,0761427598,39,MEDIUM,IN_PROGRESS,T02
 INC-0007,bird,INJURED,Duplication Road Colombo 04,2,yes,animal carrier,0771112223,88,CRITICAL,PENDING_ASSIGNMENT,
 INC-0008,mammal,TRAPPED,Construction site Nugegoda,1,yes,climbing equipment,0712223334,79,CRITICAL,PENDING_ASSIGNMENT,
@@ -11,3 +11,10 @@ INC-0009,reptile,DISPLACED,Garden in Kandy,1,no,,0723334445,24,LOW,PENDING_ASSIG
 INC-0010,bird,INJURED,Duplication Road Colombo 04,2,yes,animal carrier,0771112223,88,CRITICAL,PENDING_ASSIGNMENT,
 INC-0011,reptile,DISPLACED,Garden in Kandy,1,no,,0723334445,24,LOW,PENDING_ASSIGNMENT,
 INC-0012,mammal,TRAPPED,Construction site Nugegoda,1,yes,climbing equipment,0712223334,79,CRITICAL,PENDING_ASSIGNMENT,
+INC-0013,bird,INJURED,Duplication Road Colombo 04,2,yes,animal carrier,0771112223,88,CRITICAL,PENDING_ASSIGNMENT,
+INC-0014,reptile,DISPLACED,Garden in Kandy,1,no,,0723334445,24,LOW,PENDING_ASSIGNMENT,
+INC-0015,mammal,TRAPPED,Construction site Nugegoda,1,yes,climbing equipment,0712223334,79,CRITICAL,PENDING_ASSIGNMENT,
+INC-0016,bird,INJURED,Duplication Road Colombo 04,2,yes,animal carrier,0771112223,88,CRITICAL,PENDING_ASSIGNMENT,
+INC-0017,mammal,TRAPPED,Construction site Nugegoda,1,yes,climbing equipment,0712223334,79,CRITICAL,IN_PROGRESS,T08
+INC-0018,reptile,DISPLACED,Garden in Kandy,1,no,,0723334445,24,LOW,PENDING_ASSIGNMENT,
+INC-0019,mammal,DISPLACED,mattegoda; kottawa,1,no,net|animal carrier,01235456877,29,LOW,PENDING_ASSIGNMENT,
