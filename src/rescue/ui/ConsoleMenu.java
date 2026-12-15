@@ -87,23 +87,23 @@ public class ConsoleMenu {
     private void showMenu() {
         System.out.println();
         System.out.println(" MAIN MENU ");
-        printMenuLine(1, "[Reporter]", "Report an incident");
-        printMenuLine(2, "[Coordinator/Team]", "View incidents");
-        printMenuLine(3, "[Coordinator]", "Register a rescue team");
-        printMenuLine(4, "[Coordinator]", "View rescue teams");
-        printMenuLine(5, "[Coordinator]", "Search available teams for an incident");
-        printMenuLine(6, "[Coordinator]", "Assign a rescue team");
-        printMenuLine(7, "[Rescue Team]", "Update incident status");
-        printMenuLine(8, "[Coordinator]", "Update rescue team availability");
-        printMenuLine(9, "[Coordinator]", "Generate rescue report");
-        printMenuLine(10, "[Concurrency]", "Process multiple incoming reports");
-        printMenuLine(11, "[Concurrency]", "Calculate priorities concurrently");
-        printMenuLine(12, "[Concurrency]", "Search teams for all pending incidents");
+        printMenuLine(1,"Report an incident");
+        printMenuLine(2,"View incidents");
+        printMenuLine(3,"Register a rescue team");
+        printMenuLine(4,"View rescue teams");
+        printMenuLine(5,"Search available teams for an incident");
+        printMenuLine(6,"Assign a rescue team");
+        printMenuLine(7,"Update incident status");
+        printMenuLine(8,"Update rescue team availability");
+        printMenuLine(9,"Generate rescue report");
+        printMenuLine(10,"Process multiple incoming reports");
+        printMenuLine(11,"Calculate priorities concurrently");
+        printMenuLine(12,"Search teams for all pending incidents");
         System.out.println(" 0. Exit");
     }
 
-    private void printMenuLine(int number, String role, String text) {
-        System.out.printf("%2d. %-19s %s%n", number, role, text);
+    private void printMenuLine(int number, String text) {
+        System.out.printf("%2d. %-19s %n", number, text);
     }
 
     // input helpers

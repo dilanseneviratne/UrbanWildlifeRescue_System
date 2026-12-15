@@ -89,7 +89,7 @@ public class FileManagerTest {
     }
 
     /**
-     * FT-06: saving and loading again gives the same data (round trip).
+     * FT-05: saving and loading again gives the same data (round trip).
      */
     @Test
     public void saveThenLoadGivesSameData() throws Exception {
@@ -109,7 +109,7 @@ public class FileManagerTest {
     }
 
     /**
-     * FT-07: a file that cannot be read gives a FileOperationException.
+     * FT-06: a file that cannot be read gives a FileOperationException.
      */
     @Test(expected = FileOperationException.class)
     public void unreadableFileGivesFileOperationException() throws Exception {
